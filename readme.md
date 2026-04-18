@@ -144,11 +144,10 @@ This project demonstrates how financial data can be transformed into meaningful 
 ---
 
 ## 🔗 Links
-- 📁 Repository Link: _Add Here_
+- 📁 Repository Link: [Dashboard](https://github.com/Shwati-Khilar/PowerBi-Dashboard)
 
 ---
 
 ## 👨‍💻 Author
-
 **Shwati Kalpana Khilar**
 B.Tech CSE
